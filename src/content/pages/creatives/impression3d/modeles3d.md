@@ -21,11 +21,11 @@ Trouver des modèles 3D prêts à être imprimés sur les sites suivants :
 
 ## Logiciels de modélisation 3D
 
-### Layering
+### Layerling
 
 - [Layering en ligne](https://layerling.com/)
 
-Recommander pour les **débutants**, et la **modélisation paramétrique**.
+Recommandé pour les **débutants**, et la **modélisation paramétrique**.
 
 Layering est une application sur navigateur, gratuite et sans inscription, permettant de modéliser des objets très facilement. Pour les habitués de Tinkercad voici une version améliorée (choix du plateau correspondant à notre imprimante, fonction Hollow, pas de limite de taille du fichier à importer...).
 
