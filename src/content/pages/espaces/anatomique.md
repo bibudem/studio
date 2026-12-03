@@ -17,9 +17,9 @@ La salle peut accueillir des groupes d’environ 20 personnes pour des cours, de
 :::lieu{titre="Bibliothèque de la santé" carte="https://maps.app.goo.gl/mNeCkNXevYShtAxD9"}
 ::adresse[Pavillon Roger-Gaudry]
 
-::bouton[Réserver]{lien="https://calendrier.bib.umontreal.ca/reserve/salle-anatomique/anatomage"}
+::bouton[Réserver]{lien="https://calendrier.bib.umontreal.ca/reserve/salle-anatomique/anatomage" target="_blank"}}
 
-::bouton[Demander une formation]{lien="https://umontreal.libwizard.com/f/anatomage" type="secondaire"}
+::bouton[Demander une formation]{lien="https://umontreal.libwizard.com/f/anatomage" type="secondaire" target="_blank"}}
 
 ::bouton[Guide d'utilisation]{lien="/espaces/guide/anatomique" type="secondaire"}
 
