@@ -10,6 +10,7 @@ L’atelier de zines est un lieu idéal pour concevoir ou finaliser un zine réa
 ## Qu’est-ce qu’un zine?
 
 Un zine est une forme d’autopublication imprimée et fabriquée à la main qui circule en dehors des circuits traditionnels de l’édition.
+
 Matériel disponible à l’atelier :
 
 - Papiers, cartons, magazines récupérés
