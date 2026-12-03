@@ -59,7 +59,7 @@ export const VOCABULAIRE = {
   modalites: { genre: 'containerDirective', syntaxe: ':::modalites', attributs: {} },
   section: { genre: 'containerDirective', syntaxe: ':::section{fond=bleu100}', attributs: { fond: { obligatoire: true }, id: {} } },
   tableau: { genre: 'containerDirective', syntaxe: ':::tableau{titre="Nom du tableau"}', attributs: { titre: { obligatoire: true } } },
-  bouton: { genre: 'leafDirective', syntaxe: '::bouton[Texte du bouton]{lien=/adresse/}', attributs: { lien: { obligatoire: true }, type: { valeurs: ['principal', 'secondaire'] }, alignement: { valeurs: ['gauche', 'centre'] } } },
+    bouton: { genre: 'leafDirective', syntaxe: '::bouton[Texte du bouton]{lien=/adresse/}', attributs: { lien: { obligatoire: true }, type: { valeurs: ['principal', 'secondaire'] }, alignement: { valeurs: ['gauche', 'centre'] }, onglet: { valeurs: ['nouveau'] } } },
   icone: { genre: 'textDirective', syntaxe: ':icone[nom]{taille=40 couleur=neutre700}', attributs: { taille: {}, couleur: { valeurs: Object.keys(COULEURS_ICONE) } } },
   ...VOCABULAIRE_STUDIO,
 }
@@ -479,7 +479,7 @@ export function remarkDirectivesBib() {
           else if (noeud.name === 'section') marquer(noeud, 'section', { fond: attributs.fond, id: attributs.id })
           else if (noeud.name === 'bouton') {
             if (!texteDe(noeud).trim()) fichier.fail('Le bouton n’a pas de texte : ::bouton[Texte du bouton]{lien=/adresse/}', noeud)
-            marquer(noeud, 'bouton', { lien: attributs.lien, type: attributs.type ?? 'principal', alignement: attributs.alignement ?? 'gauche' })
+          marquer(noeud, 'bouton', { lien: attributs.lien, type: attributs.type ?? 'principal', alignement: attributs.alignement ?? 'gauche', onglet: attributs.onglet })
           }
         } else if (noeud.type === 'heading') {
           ancreTitre(noeud, fichier)
