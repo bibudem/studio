@@ -38,4 +38,15 @@ Vous pouvez réserver l’atelier pour intégrer le zine à votre enseignement. 
 
 ## Formations et soutien
 
-Un membre de l’équipe est sur place durant les heures d’ouverture.
+Envie de découvrir et de fabriquer? Un membre de l’équipe est sur place durant les heures d’ouverture.
+
+:::cartes{disposition=aeree}
+- [Découvrir la collection de zines des bibliothèques](https://umontreal.on.worldcat.org/search?queryString=b8%3Azines%20MUQA) Une collection de zines est disponible en consultation près de l’atelier. Tous nos titres sont répertoriés dans Sofia.
+- [Consulter le calendrier des bibliothèques](https://calendrier.bib.umontreal.ca/calendar?t=d&q=fabriquer%20un%20zine&cid=-1&cal=-1&inc=0) Nous offrons des ateliers de création thématiques. Un beau prétexte pour se lancer et découvrir cette forme d’expression et de diffusion de l’information!
+:::
+
+---
+
+## Le zine en 30 secondes
+
+::video[Le zine en 30 secondes]{youtube="j7812X2AT7Y" format=vertical}

@@ -22,10 +22,25 @@ interface Props {
   fichier?: string
   /** Adresse d'intégration (iframe) d'une autre plateforme */
   integration?: string
+  /** `vertical` : cadre 9:16 (YouTube Shorts), centré et moins large */
+  format?: 'vertical'
 }
 
-const { titre, youtube, loom, fichier, integration } = Astro.props
+const { titre, youtube, loom, fichier, integration, format } = Astro.props
 ---
 
-<VideoHarmonium titre={titre} youtube={youtube} loom={loom} fichier={fichier} integration={integration} />
+<VideoHarmonium titre={titre} youtube={youtube} loom={loom} fichier={fichier} integration={integration} class={format === 'vertical' ? 'bib-video--verticale' : undefined} />
+
+<style is:global>
+  /* Vidéo verticale (format=vertical) : 9:16 au lieu du 16:9 de harmonium */
+  .bib-video.bib-video--verticale:not(.bib-video--fichier),
+  .bib-video.bib-video--verticale .bib-video__cadre {
+    aspect-ratio: 9 / 16;
+  }
+
+  .bib-video.bib-video--verticale {
+    max-inline-size: min(100%, 22rem);
+    margin-inline: auto;
+  }
+</style>
 <script is:inline type="module" src={scriptVideo}></script>

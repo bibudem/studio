@@ -47,7 +47,7 @@ const FONDS_ENCADRES = ['rose300', 'rose100', 'bleu100', 'bleu200', 'jaunePale',
 export const VOCABULAIRE = {
   accordeon: { genre: 'containerDirective', syntaxe: ':::accordeon (un titre ### par volet)', attributs: {} },
   alerte: { genre: 'containerDirective', syntaxe: ':::alerte{type=info}', attributs: { type: { valeurs: ALERTES }, titre: {} } },
-  cartes: { genre: 'containerDirective', syntaxe: ':::cartes (liste de - :icone[nom] [Titre](/lien/))', attributs: { couleur: { valeurs: ['bleuPrincipal', 'vertFonce', 'rose300', 'jaune'] } } },
+  cartes: { genre: 'containerDirective', syntaxe: ':::cartes (liste de - :icone[nom] [Titre](/lien/)) ; :::cartes{disposition=aeree} : titre en haut, texte en bas, cartes plus aérées', attributs: { couleur: { valeurs: ['bleuPrincipal', 'vertFonce', 'rose300', 'jaune'] }, disposition: { valeurs: ['aeree'] } } },
   chiffres: { genre: 'containerDirective', syntaxe: ':::chiffres (un titre #### par groupe, suivi d’une liste de 2 ou 3 éléments - 1 234 libellé) ou :::chiffres{forme=tuiles} (une liste seule)', attributs: { forme: { valeurs: ['barres', 'tuiles'] } } },
   citation: { genre: 'containerDirective', syntaxe: ':::citation{source="Nom, fonction"}', attributs: { source: {} } },
   encadres: { genre: 'containerDirective', syntaxe: ':::encadres{fond=rose300} (un titre #### par encadré, suivi au besoin de :icone[nom])', attributs: { fond: { valeurs: FONDS_ENCADRES } } },
@@ -224,7 +224,7 @@ function cartes(noeud, attributs, fichier) {
   const image = formes.has('image')
   if (image && attributs.couleur) fichier.fail('« cartes » : la couleur ne s’applique qu’aux cartes à icône.', noeud)
   const forme = image ? 'image' : appel || attributs.couleur ? 'icone-appel' : 'icone'
-  marquer(noeud, 'cartes', { forme, couleur: attributs.couleur })
+  marquer(noeud, 'cartes', { forme, couleur: attributs.couleur, disposition: attributs.disposition })
 }
 
 /*

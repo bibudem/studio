@@ -24,7 +24,7 @@ export const VOCABULAIRE_STUDIO = {
   disponibilite: { genre: 'leafDirective', syntaxe: '::disponibilite[Bibliothèque]{oclc=1234567}', attributs: { oclc: { obligatoire: true } } },
   colonnes: { genre: 'containerDirective', syntaxe: '::::colonnes puis un :::colonne par colonne', attributs: {} },
   colonne: { genre: 'containerDirective', syntaxe: ':::colonne', attributs: {} },
-  video: { genre: 'leafDirective', syntaxe: '::video[Titre de la vidéo]{youtube=ID} (ou loom=ID, fichier=/videos/x.mp4, integration=https://… pour une autre plateforme)', attributs: { youtube: {}, loom: {}, fichier: {}, integration: {} } },
+  video: { genre: 'leafDirective', syntaxe: '::video[Titre de la vidéo]{youtube=ID} (ou loom=ID, fichier=/videos/x.mp4, integration=https://… pour une autre plateforme) ; format=vertical pour une vidéo verticale (YouTube Shorts)', attributs: { youtube: {}, loom: {}, fichier: {}, integration: {}, format: { valeurs: ['vertical'] } } },
   copier: { genre: 'textDirective', syntaxe: ':copier[texte à copier]', attributs: {} },
   encart: { genre: 'leafDirective', syntaxe: '::encart{nom=droit-auteur} (src/content/encarts/)', attributs: { nom: { obligatoire: true } } },
   pano360: { genre: 'leafDirective', syntaxe: '::pano360[Titre]{image=/img/pano/x.webp alt="…" legende="…"}', attributs: { image: { obligatoire: true }, alt: { obligatoire: true }, legende: {} } },

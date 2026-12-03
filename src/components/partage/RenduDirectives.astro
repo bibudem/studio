@@ -278,7 +278,7 @@ const TAILLE_CARTE = { xs: 12, sm: 6 }
           )
         }
         return (
-          <div class="cartes-icones">
+          <div class:list={['cartes-icones', { 'cartes-icones--aeree': a.disposition === 'aeree' }]}>
             <Grille container spacing="var(--espace-grille)" alignItems="stretch" data-revelation="groupe">
               {cartes.map((carte) => (
                 <Grille size={TAILLE_CARTE}>
@@ -496,6 +496,22 @@ const TAILLE_CARTE = { xs: 12, sm: 6 }
   /* studio·bib : les cartes d'une rangée ont la même hauteur (celle de la plus haute) */
   .cartes-icones :global(.bib-carte-compacte) {
     height: 100%;
+  }
+
+  /* :::cartes{disposition=aeree} : titre collé en haut, texte d'appel en bas,
+     pastille centrée comme d'habitude ; plus d'air dans et entre les cartes */
+  .cartes-icones--aeree :global(.bib-carte-compacte) {
+    grid-template-rows: auto 1fr;
+    align-content: stretch;
+    row-gap: var(--espace-1);
+  }
+
+  .cartes-icones--aeree :global(.bib-carte-compacte__titre) {
+    align-self: start;
+  }
+
+  .cartes-icones--aeree :global(.bib-carte-compacte__description) {
+    align-self: end;
   }
 
   /* Image et texte (taille normale) : un bloc de la page, --espace-bloc
