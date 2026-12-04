@@ -49,10 +49,11 @@ Les équipements installés dans les bibliothèques sont la propriété de l’U
 
 5. **Impression 3D**
 
-   a) Utiliser uniquement les filaments fournis par les bibliothèques de l'UdeM.\
-   b) Aviser les membres de l'équipe des bibliothèques présents si le temps prévu de l'impression dépasse l'heure de fermeture des comptoirs de services.
+   a) Une seule impression à la fois par personne.\
+   b) Utiliser uniquement les filaments fournis par les bibliothèques de l'UdeM.\
+   c) Aviser les membres de l'équipe des bibliothèques présents si le temps prévu de l'impression dépasse l'heure de fermeture des comptoirs de services.
 
-6. **Respecter les plages horaires et les réservations.**
+7. **Respecter les plages horaires et les réservations.**
 
    a) Réserver uniquement les plages dont vous avez réellement besoin.\
    b) Arriver et quitter à l’heure.\
