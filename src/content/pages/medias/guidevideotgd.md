@@ -5,6 +5,10 @@ aide: crea
 derniereMaj: 2026-10-31
 ---
 
+:::alerte{type="attention"}
+Le studio vidéo Thérèse-Gouin-Décarie est actuellement indisponible, nous travaillons à son retour, merci de votre compréhension.
+:::
+
 Le studio vidéo de la Bibliothèque Thérèse-Gouin-Décarie (TGD) permet de créer en toute simplicité des vidéos dans un espace spécifiquement aménagé. Vous aurez seulement besoin d'une clé USB. C'est l'endroit idéal pour pratiquer une présentation orale, créer des capsules de formation, ajouter du contenu vidéo dans un travail ou réaliser une présentation par affiche avec incrustation d’images!
 
 ---
