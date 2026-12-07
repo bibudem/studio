@@ -6,6 +6,10 @@ aide: crea
 derniereMaj: 2026-10-19
 ---
 
+:::alerte{type="attention"}
+Le studio vidéo Thérèse-Gouin-Décarie est actuellement indisponible, nous travaillons à son retour, merci de votre compréhension.
+:::
+
 Les studios vidéo proposent à la communauté de l’UdeM tout l’équipement nécessaire pour concevoir des vidéos de qualité, selon différents modes de présentation. Leur environnement simplifié permet de réaliser des enregistrements sans avoir à se soucier des aspects techniques. Les studios sont conçus pour favoriser une utilisation en toute autonomie.
 
 ---
