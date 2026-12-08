@@ -14,4 +14,4 @@ On ne peut pas tout énumérer ici, mais on a pensé à (presque) tout :
 - Clés USB
 - Casques audio...
 
-Rendez-vous simplement au comptoir d'accueil des bibliothèques. Notre personnel se fera un plaisir de vous renseigner sur la disponibilité des accessoires et de vous fournir celui dont vous avez besoin. Notez que la sélection d'accessoires varie selon la bibliothèque.
+Rendez-vous simplement au comptoir d'accueil des bibliothèques. Notre personnel se fera un plaisir de vous renseigner sur la disponibilité des accessoires. Notez que la sélection d'accessoires varie selon la bibliothèque.
