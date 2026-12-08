@@ -1,14 +1,10 @@
 ---
 title: Art textile
 description: "Guides de la brodeuse numérique Brother NS2750D et de la machine à coudre de l'Atelier de fabrication de la Bibliothèque Thérèse-Gouin-Décarie (UdeM)."
-derniereMaj: 2026-10-19
+derniereMaj: 2026-12-08
 ---
 
-:::alerte{type="attention"}
-La brodeuse numérique est actuellement indisponible, nous travaillons à son retour, merci de votre compréhension.
-:::
-
-Cette section est destinée à vous aider à mieux comprendre l'utilisation de la brodeuse numérique et de la machine à coudre, disponibles à l'[Atelier de fabrication](/espaces/ateliers) de la [Bibliothèque Thérèse-Gouin-Décarie](https://bib.umontreal.ca/horaires/#therese-gouin-decarie). Trouver la documentation, utiliser un modèle existant, créer son propre modèle simple ou complexe... tout ce que vous voulez savoir se trouve ici.
+Cette section est destinée à vous aider à mieux comprendre l'utilisation de la machine à coudre, disponibles à l'[Atelier de fabrication](/espaces/ateliers) de la [Bibliothèque Thérèse-Gouin-Décarie](https://bib.umontreal.ca/horaires/#therese-gouin-decarie).
 
 ---
 

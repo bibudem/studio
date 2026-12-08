@@ -114,10 +114,10 @@ Cliquer sur l’onglet **Supports** → **Activer les supports** → **Trancher 
 
 ![Aperçu du tranchage : objets en rouge avec les supports générés en vert](./images/configurer_bambu_studio_21.webp)
 
-### Jupe
+### Adhérence au lit
 
-L'ajout d’une jupe autour de l’objet est parfois nécessaire pour assurer son adhérence au plateau.
-**Global** → **Autre** → **Boucle de jupe** x 1 → **Type de bordure extérieure uniquement** → **Trancher le plateau**. La jupe apparaît en bleu autour de l’objet.
+L'ajout d’une bordure autour de l’objet est parfois nécessaire pour assurer son adhérence au plateau.
+**Global** → **Autre** → **Type de bordure** → **choisir le plus pertinent entre extérieur ou intérieur** → **Ajuster si besoin sa largeur** →  **Trancher le plateau**. La bordure apparaît en bleu autour de l’objet.
 
 ![Bambu Studio : onglet Autre (1), section Adhérence au lit avec Boucles de jupe à 1 (2)](./images/configurer_bambu_studio_22.webp)
 
