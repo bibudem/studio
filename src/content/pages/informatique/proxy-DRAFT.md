@@ -9,7 +9,7 @@ derniereMaj: 2026-12-08
 Le serveur mandataire (proxy) de l'UdeM permet d'accéder aux ressources électroniques des bibliothèques à l'extérieur du campus.
 
 
-## Étape 0 - Configurer selon votre navigateur interne {#selectionner-votre-navigateur-internet}
+## Étape 0 - Configurer selon votre navigateur internet {#selectionner-votre-navigateur-internet}
 Nouveau :
 
 **Chrome**
