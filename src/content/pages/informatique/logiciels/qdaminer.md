@@ -2,7 +2,7 @@
 title: Logiciel QDA Miner
 description: "QDA Miner, logiciel d'analyse qualitative, s'installe sur Windows via la Logithèque UdeM. Pas offert sur Mac : postes des bibliothèques ou accès à distance."
 aide: info
-derniereMaj: 2026-10-19
+derniereMaj: 2026-12-08
 ---
 
 Le logiciel **QDA Miner** est un logiciel d'analyse qualitative.
@@ -39,7 +39,7 @@ Supprimez le logiciel, redémarrez, puis réinstallez.
   - Lundi–Vendredi : 6h à 23h
   - Week-end : 8h à 14h30
 - **Aide en ligne :** [ti.umontreal.ca/besoin-daide](https://ti.umontreal.ca/besoin-daide)
-- **Soutien informatique en bibliothèque :** [bib.umontreal.ca/soutien-informatique](https://bib.umontreal.ca/soutien-informatique)
+- **Soutien informatique en bibliothèque :** [bib.umontreal.ca/soutien-informatique](https://studio.bib.umontreal.ca/a-propos/soutien-informatique/)
 :::
 
 ::::onglet[macOS]{valeur="macos"}

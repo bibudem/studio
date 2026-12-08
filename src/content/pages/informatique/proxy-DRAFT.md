@@ -3,27 +3,58 @@ title: Configurer le serveur mandataire (proxy)
 description: "Configurer le proxy de l'UdeM sur Windows, macOS, Android ou Linux pour accéder hors campus aux ressources électroniques : test, dépannage, désinstallation."
 aide: info
 brouillon: true
-derniereMaj: 2026-12-04
+derniereMaj: 2026-12-08
 ---
 
 Le serveur mandataire (proxy) de l'UdeM permet d'accéder aux ressources électroniques des bibliothèques à l'extérieur du campus.
 
+
+## Étape 0 - Configurer selon votre navigateur interne {#selectionner-votre-navigateur-internet}
+Nouveau :
+
+**Chrome**
+1. Ouvrir [la page de l'extension](https://chromewebstore.google.com/detail/proxy-des-biblioth%C3%A8ques-u/imiehadnaphbllbkpkjfmkcadcadmmaf)
+2. Cliquer **Ajouter à Chrome**
+3. Cliquer **Ajouter l'extension**
+4. Épingler l'extension
+*Cliquez l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la punaise à côté de l'extension. Son icône restera ainsi toujours visible.*
+5. Ouvrir l'extension
+6. Ouvrir bouton **Activer le Proxy**
+7. Cliquer **Tester mon accès**
+8. S'authentifier avec vos identifiants UdeM.
+9. Vérifier que vous voyez le message **Votre configuration Proxy est fonctionnelle**.
+
+**Edge**
+1. Ouvrir [la page de l'extension](https://chromewebstore.google.com/detail/proxy-des-biblioth%C3%A8ques-u/imiehadnaphbllbkpkjfmkcadcadmmaf)
+2. Cliquer **Ajouter à Chrome**
+3. Cliquer **Ajouter une extension**
+5. Épingler l'extension
+*Cliquez l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la punaise à côté de l'extension. Son icône restera ainsi toujours visible.*
+1. Ouvrir l'extension
+2. Ouvrir bouton **Activer le Proxy**
+3. Cliquer **Tester mon accès**
+4. S'authentifier avec vos identifiants UdeM.
+5. Vérifier que vous voyez le message **Votre configuration Proxy est fonctionnelle**.
+
+**Firefox**
+1. Ouvrir [la page de l'extension](https://chromewebstore.google.com/detail/proxy-des-biblioth%C3%A8ques-u/imiehadnaphbllbkpkjfmkcadcadmmaf)
+2. Cliquer **Ajouter à Chrome**
+3. Cliquer **Ajouter l'extension**
+4. Épingler l'extension
+*Cliquez l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la punaise à côté de l'extension. Son icône restera ainsi toujours visible.*
+5. Ouvrir l'extension
+6. Ouvrir bouton **Activer le Proxy**
+7. Cliquer **Tester mon accès**
+8. S'authentifier avec vos identifiants UdeM.
+9. Vérifier que vous voyez le message « Votre configuration Proxy est fonctionnelle ».
+
+Ancienne config:
 ## Étape 1 - EXT Configurer selon votre système d'exploitation {#selectionner-votre-systeme-d-exploitation}
 
 :::::::onglets{groupe="os-tabs"}
 :::::onglet[Windows]
 ::::onglets{groupe="Windows"}
 :::onglet[Windows 11]{valeur="Windows11"}
-
-Nouveau:
-1. Depuis le Chrome Webstore [Télécharger l'extension](https://chromewebstore.google.com/detail/proxy-des-biblioth%C3%A8ques-u/imiehadnaphbllbkpkjfmkcadcadmmaf)
-2. Cliquer **Ajouter à Chrome**
-3. Confirmer l'installation
-Une fenêtre affiche les autorisations demandées, par exemple « Lire et modifier vos données sur tous les sites ». Si elles vous semblent raisonnables, cliquez sur « Ajouter l'extension ».
-4. Épingler l'extension
-Cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la punaise à côté de l'extension. Son icône restera ainsi toujours visible.
-
-Ancien :
 1. **Démarrer → Paramètres → Réseau et Internet → Proxy** (*ou Mandataire*).
 2. Désactiver **Détecter automatiquement les paramètres**.
 3. Sous **Utiliser un script d’installation**, cliquer **Configurer**.
