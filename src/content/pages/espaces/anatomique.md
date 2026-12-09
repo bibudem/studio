@@ -2,7 +2,6 @@
 title: Salle anatomique
 description: "Salle anatomique de la Bibliothèque de la santé (L-668-1) avec table Anatomage pour explorer l'anatomie en 3D."
 image: "../images/cover/anatomique.webp"
-nonListee: true
 derniereMaj: 2026-11-24
 ---
 
