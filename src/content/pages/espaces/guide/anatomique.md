@@ -3,7 +3,6 @@ title: Guide d'utilisation de la salle anatomique
 titreMenu: Guide de la salle anatomique
 description: "Guide de la salle anatomique : écrans muraux, gestes et menus de la table Anatomage, outils pour explorer les cadavres et ressources de formation."
 sommaireMax: 3
-nonListee: true
 derniereMaj: 2026-11-23
 ---
 

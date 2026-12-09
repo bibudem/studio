@@ -25,6 +25,11 @@
       enfants:
         - page: espaces/guide/visualisation
           cache: true
+    - titre: Salle anatomique
+      page: espaces/anatomique
+      enfants:
+        - page: espaces/guide/anatomique
+          cache: true
     - titre: Salles de visionnement
       page: espaces/visionnement
       enfants:
