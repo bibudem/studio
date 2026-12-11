@@ -14,7 +14,7 @@ import { messageIconeInconnue, trouverIcone } from './icones.mjs'
 const drapeau = { drapeau: true }
 
 export const VOCABULAIRE_STUDIO = {
-  onglets: { genre: 'containerDirective', syntaxe: '::::onglets{groupe=os} puis un :::onglet[Libellé] par volet', attributs: { groupe: {}, url: drapeau } },
+  onglets: { genre: 'containerDirective', syntaxe: '::::onglets{groupe=os} puis un :::onglet[Libellé] par volet ; centre pour centrer la rangée d’onglets', attributs: { groupe: {}, url: drapeau, centre: drapeau } },
   onglet: { genre: 'containerDirective', syntaxe: ':::onglet[Libellé]{valeur=windows defaut}', attributs: { valeur: {}, defaut: drapeau } },
   'masquer-si': { genre: 'containerDirective', syntaxe: ':::masquer-si{groupe=os valeur=iOS}', attributs: { groupe: { obligatoire: true }, valeur: { obligatoire: true } } },
   lieu: { genre: 'containerDirective', syntaxe: ':::lieu{titre="Bibliothèque…" carte=https://maps…} puis ::adresse[…], le texte et des ::bouton', attributs: { titre: { obligatoire: true }, carte: {}, lien: {} } },

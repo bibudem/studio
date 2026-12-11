@@ -234,11 +234,20 @@ const TAILLE_CARTE = { xs: 12, sm: 6 }
       case 'boutons':
         return (
           <div class:list={['boutons', { centre: a.centre }]}>
-            {directives(noeud.enfants).map((bouton) => (
+            {directives(noeud.enfants).map((bouton) => {
+              const element = (
                 <Bouton href={bouton.attributs.lien} target={bouton.attributs.onglet === 'nouveau' ? '_blank' : undefined} primary={bouton.attributs.type !== 'secondaire'} secondary={bouton.attributs.type === 'secondaire'}>
-                <Astro.self noeuds={bouton.enfants} />
-              </Bouton>
-            ))}
+                  <Astro.self noeuds={bouton.enfants} />
+                </Bouton>
+              )
+              // Logo décoratif au-dessus du bouton : le libellé nomme déjà la destination (alt vide)
+              return bouton.attributs.logo ? (
+                <div class="bouton-logo">
+                  <img src={bouton.attributs.logo} alt="" width="64" height="64" loading="lazy" />
+                  {element}
+                </div>
+              ) : element
+            })}
           </div>
         )
       case 'a':
@@ -486,6 +495,19 @@ const TAILLE_CARTE = { xs: 12, sm: 6 }
 
   .boutons.centre {
     justify-content: center;
+  }
+
+  .bouton-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-block-start: var(--espace-element);
+  }
+
+  .bouton-logo img {
+    display: block;
+    inline-size: 4rem;
+    block-size: 4rem;
   }
 
   /* Grilles de cartes : mêmes écarts que les blocs de vitrine */

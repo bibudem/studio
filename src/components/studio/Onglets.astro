@@ -18,12 +18,14 @@ import { directivesNommees, niveauTitre, type NoeudDirective } from '@/lib/direc
 interface Props {
   groupe?: string
   url?: boolean
+  /** Rangée d'onglets centrée (alignée à gauche par défaut) */
+  centre?: boolean
   /** Niveau des titres des panneaux (rendu sans JS), juste sous le titre qui précède : calculé par rehypeDirectivesBib */
   niveau?: number
   enfants: NoeudDirective[]
 }
 
-const { groupe, url = false, niveau = 3, enfants } = Astro.props
+const { groupe, url = false, centre = false, niveau = 3, enfants } = Astro.props
 const volets = directivesNommees(enfants, 'onglet')
 const libelles = volets.map((v) => String(v.attributs.libelle))
 const valeurs = volets.map((v) => String(v.attributs.valeur ?? v.attributs.libelle))
@@ -39,7 +41,7 @@ const descendu = html.replace(/<h([2-6])(\s[^>]*\bdata-titre-panneau\b[^>]*)>([\
 })
 ---
 
-<JeuOnglets class="onglets-studio" horizontal tabs={libelles} valeurs={valeurs} groupe={groupe} url={url} defaultTab={defaut >= 0 ? defaut + 1 : 1} niveauTitre={niveauTitre(niveau)}>
+<JeuOnglets class:list={['onglets-studio', { centre }]} horizontal tabs={libelles} valeurs={valeurs} groupe={groupe} url={url} defaultTab={defaut >= 0 ? defaut + 1 : 1} niveauTitre={niveauTitre(niveau)}>
   <Fragment set:html={descendu} />
 </JeuOnglets>
 
@@ -52,7 +54,7 @@ const descendu = html.replace(/<h([2-6])(\s[^>]*\bdata-titre-panneau\b[^>]*)>([\
   }
 
   /* Rangée d'onglets alignée à gauche, comme le texte (JeuOnglets la centre) */
-  .onglets-studio.onglets-studio :global(.liste) {
+  .onglets-studio.onglets-studio:not(.centre) :global(.liste) {
     margin-inline: 0;
   }
 

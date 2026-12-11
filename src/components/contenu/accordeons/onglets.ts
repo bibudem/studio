@@ -77,9 +77,29 @@ function ecrireStockage(groupe: string, valeur: string) {
 
 const lireAdresse = (groupe: string) => new URLSearchParams(location.search).get(groupe)
 
-/** Valeur courante d'un groupe : jeu de la page, sinon adresse, sinon choix gardé */
+/**
+ * Groupe « navigateur » : sans choix de la personne, l'onglet du navigateur
+ * utilisé. Edge et les autres navigateurs Chromium annoncent aussi « Chrome/ » :
+ * Edge est donc testé avant. Brave se présente comme Chrome (bon onglet :
+ * même magasin). Inconnu (Safari…) : l'onglet par défaut.
+ */
+function detecterNavigateur() {
+  const agent = navigator.userAgent
+  if (/\bEdg\//.test(agent)) return 'Edge'
+  if (/\bFirefox\//.test(agent)) return 'Firefox'
+  if (/\bChrome\//.test(agent)) return 'Chrome'
+  return null
+}
+
+const DETECTIONS: Record<string, () => string | null> = { navigateur: detecterNavigateur }
+
+/**
+ * Valeur courante d'un groupe : jeu de la page, sinon adresse, sinon valeur
+ * détectée, sinon choix gardé. La détection passe avant le choix gardé : un
+ * onglet ouvert par curiosité ne doit pas cacher celui du navigateur utilisé.
+ */
 function valeurDuGroupe(groupe: string) {
-  return valeursGroupes.get(groupe) ?? lireAdresse(groupe) ?? lireStockage(groupe)
+  return valeursGroupes.get(groupe) ?? lireAdresse(groupe) ?? DETECTIONS[groupe]?.() ?? lireStockage(groupe)
 }
 
 function annoncer(groupe: string, valeur: string) {
