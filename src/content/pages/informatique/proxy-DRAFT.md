@@ -11,33 +11,39 @@ Le serveur mandataire (proxy) de l'UdeM permet d'accéder aux ressources électr
 
 ## Installer l'extension {#extension}
 
-L'extension **Proxy des bibliothèques UdeM** configure le proxy pour vous, en quelques clics. Choisissez votre navigateur, cliquez sur le bouton, puis suivez la vidéo ou les étapes.
+L'extension **Proxy des bibliothèques UdeM** configure le proxy pour vous, en quelques clics. Choisissez votre navigateur, cliquez sur **Installer l'extension**, puis suivez la vidéo ou les étapes.
 
-::::onglets{groupe="navigateur" centre}
+:::::onglets{groupe="navigateur" centre}
 :::onglet[Chrome]
 ::bouton[Installer l'extension pour Chrome]{lien=https://chromewebstore.google.com/detail/proxy-des-biblioth%C3%A8ques-u/imiehadnaphbllbkpkjfmkcadcadmmaf onglet=nouveau type=secondaire alignement=centre logo=/img/navigateurs/chrome.svg}
 
 ::video[Vidéo : installer l'extension dans Chrome]{fichier="/videos/proxy-extension-chrome.mp4"}
 
-1. Cliquez sur **Ajouter à Chrome**, puis **Ajouter l'extension**.
-2. Épinglez l'extension : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis la punaise à côté de l'extension. Son icône restera ainsi toujours visible.
-3. Ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
-4. Cliquez sur **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
-5. Vérifiez que le message **« Votre configuration Proxy est fonctionnelle »** s'affiche.
+1. **Ajoutez l'extension** : cliquez sur **Ajouter à Chrome**, puis sur **Ajouter l'extension**.
+2. **Épinglez-la** : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la punaise à côté de l'extension. Son icône reste ainsi visible.
+3. **Activez le proxy** : ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
+4. **Testez votre accès** : cliquez sur **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
+
+C'est prêt quand le message **Votre configuration Proxy est fonctionnelle** s'affiche.
 :::
 
-:::onglet[Firefox]
+::::onglet[Firefox]
+:::alerte{type="attention" titre="Autorisez les fenêtres privées"}
+Pendant l'installation, cochez **Autoriser cette extension à s'exécuter dans des fenêtres privées**. Sans cette autorisation, l'extension ne peut pas activer le proxy.
+:::
+
 ::bouton[Installer l'extension pour Firefox]{lien=https://addons.mozilla.org/fr/firefox/addon/proxy-des-biblioth%C3%A8ques-udem/ onglet=nouveau type=secondaire alignement=centre logo=/img/navigateurs/firefox.svg}
 
 ::video[Vidéo : installer l'extension dans Firefox]{fichier="/videos/proxy-extension-firefox.mp4"}
 
-1. Cliquez sur **Ajouter à Firefox**.
-2. Dans la fenêtre qui s'ouvre, cochez **Autoriser cette extension à s'exécuter dans des fenêtres privées**, puis cliquez sur **Ajouter**. Sans cette autorisation, l'extension ne peut pas activer le proxy.
-3. Épinglez l'extension : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis la roue dentée à côté de l'extension et **Épingler à la barre d'outils**.
-4. Ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
-5. Cliquez sur **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
-6. Vérifiez que le message **« Votre configuration Proxy est fonctionnelle »** s'affiche.
-:::
+1. **Ajoutez l'extension** : cliquez sur **Ajouter à Firefox**.
+2. **Autorisez les fenêtres privées** : dans la fenêtre qui s'ouvre, cochez **Autoriser cette extension à s'exécuter dans des fenêtres privées**, puis cliquez sur **Ajouter**.
+3. **Épinglez-la** : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la roue dentée à côté de l'extension et sur **Épingler à la barre d'outils**.
+4. **Activez le proxy** : ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
+5. **Testez votre accès** : cliquez sur **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
+
+C'est prêt quand le message **Votre configuration Proxy est fonctionnelle** s'affiche.
+::::
 
 :::onglet[Edge]
 Edge installe l'extension depuis le Chrome Web Store : le bouton vous y mène.
@@ -46,22 +52,20 @@ Edge installe l'extension depuis le Chrome Web Store : le bouton vous y mène.
 
 ::video[Vidéo : installer l'extension dans Edge]{fichier="/videos/proxy-extension-edge.mp4"}
 
-1. Dans la bannière en haut de la page, cliquez sur **Autoriser les extensions provenant d'autres magasins**, puis **Autoriser**.
-2. Cliquez sur **Ajouter à Chrome**, puis **Ajouter une extension**.
-3. Épinglez l'extension : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis l'œil à côté de l'extension. Son icône restera ainsi toujours visible.
-4. Ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
-5. Cliquez sur **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
-6. Vérifiez que le message **« Votre configuration Proxy est fonctionnelle »** s'affiche.
-:::
-::::
+1. **Ajoutez l'extension** : dans la bannière sombre en haut de la page, cliquez sur **Obtenir l'extension** (et non sur **Ajouter à Google Chrome**), puis sur **Ajouter une extension**.
+2. **Épinglez-la** : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la punaise à côté de l'extension. Son icône reste ainsi visible.
+3. **Activez le proxy** : ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
+4. **Testez votre accès** : cliquez sur **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
 
-Si l'extension fonctionne, la configuration est terminée : vous n'avez pas besoin de configurer votre système.
+C'est prêt quand le message **Votre configuration Proxy est fonctionnelle** s'affiche.
+:::
+:::::
 
 ---
 
 ## Autre navigateur ou appareil ? {#autre-navigateur}
 
-Pour Safari, Android, Linux, ou si vous ne pouvez pas installer l'extension, configurez le proxy dans les paramètres de votre système.
+Pour Android, Linux, ou si vous ne pouvez pas installer l'extension, utilisez cette méthode alternative.
 
 ::::::::accordeon
 ### Configurer votre système {#selectionner-votre-systeme-d-exploitation}
