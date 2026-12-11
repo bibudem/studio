@@ -2,7 +2,7 @@
 title: Accéder aux ressources hors campus avec le proxy
 description: "Installer l'extension Proxy des bibliothèques UdeM (Chrome, Edge, Firefox) ou configurer le proxy sur Windows, macOS, Android ou Linux pour accéder hors campus aux ressources électroniques : test, dépannage, désinstallation."
 aide: info
-brouillon: true
+nonListee: true
 derniereMaj: 2026-12-11
 ---
 
