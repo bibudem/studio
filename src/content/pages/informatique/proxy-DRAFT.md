@@ -22,7 +22,7 @@ L'extension **Proxy des bibliothèques UdeM** configure le proxy pour vous, en q
 1. **Ajoutez l'extension** : cliquez **Ajouter à Chrome**, puis **Ajouter l'extension**.
 2. **Épinglez-la** : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la punaise à côté de l'extension. Son icône reste ainsi visible.
 3. **Activez le proxy** : ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
-4. **Testez votre accès** : cliquez **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
+4. **Testez votre accès** : cliquez **Tester mon accès**, puis authentifiez-vous avec vos identifiants UdeM.
 
 C'est prêt quand le message **Votre configuration Proxy est fonctionnelle** s'affiche.
 :::
@@ -40,7 +40,7 @@ Pendant l'installation, cochez **Autoriser cette extension à s'exécuter dans d
 2. **Autorisez les fenêtres privées** : dans la fenêtre qui s'ouvre, cochez **Autoriser cette extension à s'exécuter dans des fenêtres privées**, puis cliquez **Ajouter**.
 3. **Épinglez-la** : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la roue dentée à côté de l'extension et sur **Épingler à la barre d'outils**.
 4. **Activez le proxy** : ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
-5. **Testez votre accès** : cliquez **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
+5. **Testez votre accès** : cliquez **Tester mon accès**, puis authentifiez-vous avec vos identifiants UdeM.
 
 C'est prêt quand le message **Votre configuration Proxy est fonctionnelle** s'affiche.
 ::::
@@ -55,7 +55,7 @@ Edge installe l'extension depuis le Chrome Web Store : le bouton vous y mène.
 1. **Ajoutez l'extension** : dans la bannière sombre en haut de la page, cliquez **Obtenir l'extension** (et non **Ajouter à Google Chrome**), puis **Ajouter une extension**.
 2. **Épinglez-la** : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la punaise à côté de l'extension. Son icône reste ainsi visible.
 3. **Activez le proxy** : ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
-4. **Testez votre accès** : cliquez **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
+4. **Testez votre accès** : cliquez **Tester mon accès**, puis authentifiez-vous avec vos identifiants UdeM.
 
 C'est prêt quand le message **Votre configuration Proxy est fonctionnelle** s'affiche.
 :::
