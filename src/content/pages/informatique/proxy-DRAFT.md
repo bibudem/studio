@@ -3,7 +3,7 @@ title: Accéder aux ressources hors campus avec le proxy
 description: "Installer l'extension Proxy des bibliothèques UdeM (Chrome, Edge, Firefox) ou configurer le proxy sur Windows, macOS, Android ou Linux pour accéder hors campus aux ressources électroniques : test, dépannage, désinstallation."
 aide: info
 brouillon: true
-derniereMaj: 2026-12-08
+derniereMaj: 2026-12-11
 ---
 
 Le serveur mandataire (proxy) de l'UdeM permet d'accéder aux ressources électroniques des bibliothèques à l'extérieur du campus.
@@ -11,7 +11,7 @@ Le serveur mandataire (proxy) de l'UdeM permet d'accéder aux ressources électr
 
 ## Installer l'extension {#extension}
 
-L'extension **Proxy des bibliothèques UdeM** configure le proxy pour vous, en quelques clics. Choisissez votre navigateur, cliquez sur **Installer l'extension**, puis suivez la vidéo ou les étapes.
+L'extension **Proxy des bibliothèques UdeM** configure le proxy pour vous, en quelques clics. Choisissez votre navigateur, cliquez **Installer l'extension**, puis suivez la vidéo ou les étapes.
 
 :::::onglets{groupe="navigateur" centre}
 :::onglet[Chrome]
@@ -19,10 +19,10 @@ L'extension **Proxy des bibliothèques UdeM** configure le proxy pour vous, en q
 
 ::video[Vidéo : installer l'extension dans Chrome]{fichier="/videos/proxy-extension-chrome.mp4"}
 
-1. **Ajoutez l'extension** : cliquez sur **Ajouter à Chrome**, puis sur **Ajouter l'extension**.
+1. **Ajoutez l'extension** : cliquez **Ajouter à Chrome**, puis **Ajouter l'extension**.
 2. **Épinglez-la** : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la punaise à côté de l'extension. Son icône reste ainsi visible.
 3. **Activez le proxy** : ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
-4. **Testez votre accès** : cliquez sur **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
+4. **Testez votre accès** : cliquez **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
 
 C'est prêt quand le message **Votre configuration Proxy est fonctionnelle** s'affiche.
 :::
@@ -36,11 +36,11 @@ Pendant l'installation, cochez **Autoriser cette extension à s'exécuter dans d
 
 ::video[Vidéo : installer l'extension dans Firefox]{fichier="/videos/proxy-extension-firefox.mp4"}
 
-1. **Ajoutez l'extension** : cliquez sur **Ajouter à Firefox**.
-2. **Autorisez les fenêtres privées** : dans la fenêtre qui s'ouvre, cochez **Autoriser cette extension à s'exécuter dans des fenêtres privées**, puis cliquez sur **Ajouter**.
+1. **Ajoutez l'extension** : cliquez **Ajouter à Firefox**.
+2. **Autorisez les fenêtres privées** : dans la fenêtre qui s'ouvre, cochez **Autoriser cette extension à s'exécuter dans des fenêtres privées**, puis cliquez **Ajouter**.
 3. **Épinglez-la** : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la roue dentée à côté de l'extension et sur **Épingler à la barre d'outils**.
 4. **Activez le proxy** : ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
-5. **Testez votre accès** : cliquez sur **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
+5. **Testez votre accès** : cliquez **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
 
 C'est prêt quand le message **Votre configuration Proxy est fonctionnelle** s'affiche.
 ::::
@@ -52,10 +52,10 @@ Edge installe l'extension depuis le Chrome Web Store : le bouton vous y mène.
 
 ::video[Vidéo : installer l'extension dans Edge]{fichier="/videos/proxy-extension-edge.mp4"}
 
-1. **Ajoutez l'extension** : dans la bannière sombre en haut de la page, cliquez sur **Obtenir l'extension** (et non sur **Ajouter à Google Chrome**), puis sur **Ajouter une extension**.
+1. **Ajoutez l'extension** : dans la bannière sombre en haut de la page, cliquez **Obtenir l'extension** (et non **Ajouter à Google Chrome**), puis **Ajouter une extension**.
 2. **Épinglez-la** : cliquez sur l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis sur la punaise à côté de l'extension. Son icône reste ainsi visible.
 3. **Activez le proxy** : ouvrez l'extension et activez l'interrupteur **Utiliser le proxy**.
-4. **Testez votre accès** : cliquez sur **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
+4. **Testez votre accès** : cliquez **Tester mon accès**, puis connectez-vous avec vos identifiants UdeM.
 
 C'est prêt quand le message **Votre configuration Proxy est fonctionnelle** s'affiche.
 :::
@@ -76,7 +76,7 @@ Pour Android, Linux, ou si vous ne pouvez pas installer l'extension, utilisez ce
 :::onglet[Windows 11]{valeur="Windows11"}
 1. **Démarrer → Paramètres → Réseau et Internet → Proxy** (*ou Mandataire*).
 2. Désactivez **Détecter automatiquement les paramètres**.
-3. Sous **Utiliser un script d’installation**, cliquez sur **Configurer**.
+3. Sous **Utiliser un script d’installation**, cliquez **Configurer**.
 4. Activez **Utiliser un script de configuration**.
 5. Saisissez :copier[https://proxy.umontreal.ca].
 6. Cliquez sur **Enregistrer**.
@@ -90,7 +90,7 @@ Pour Android, Linux, ou si vous ne pouvez pas installer l'extension, utilisez ce
 1. **Démarrer → Paramètres → Réseau et Internet → Proxy**.
 2. Activez **Utiliser un script d’installation**.
 3. Saisissez :copier[https://proxy.umontreal.ca].
-4. Cliquez sur **Enregistrer**.
+4. Cliquez **Enregistrer**.
 
 **Tutoriel vidéo**
 
@@ -106,12 +106,12 @@ Pour Android, Linux, ou si vous ne pouvez pas installer l'extension, utilisez ce
 Apple limite la compatibilité de Safari avec notre proxy. Sur macOS, veuillez utiliser Chrome, Firefox, Edge ou Brave plutôt que Safari.
 :::
 
-1. Cliquez sur l'icône Wi‑Fi en haut à droite de l'écran.
-2. Cliquez sur **Réglages Wi‑Fi**. Si un cadenas fermé s’affiche, cliquez dessus pour le déverrouiller.
-3. Cliquez sur **Détails**.
+1. Cliquez l'icône Wi‑Fi en haut à droite de l'écran.
+2. Cliquez **Réglages Wi‑Fi**. Si un cadenas fermé s’affiche, cliquez dessus pour le déverrouiller.
+3. Cliquez **Détails**.
 4. Sélectionnez l'onglet **Serveurs mandataires** → activez **Configuration de serveur mandataire automatique**.
 5. Saisissez :copier[https://proxy.umontreal.ca].
-6. Cliquez sur **OK**, puis **Appliquer**.
+6. Cliquez **OK**, puis **Appliquer**.
 
 **Tutoriel vidéo**
 
@@ -127,12 +127,12 @@ Cette vidéo montre Safari à titre d'exemple, mais veuillez plutôt utiliser Ch
 Apple limite la compatibilité de Safari avec notre proxy. Sur macOS, veuillez utiliser Chrome, Firefox, Edge ou Brave plutôt que Safari.
 :::
 
-1. Cliquez sur l'icône Wi‑Fi en haut à droite de l'écran.
-2. Cliquez sur **Préférences réseau**. Si un cadenas fermé s’affiche, cliquez dessus pour le déverrouiller avec le mot de passe administrateur.
-3. Cliquez sur **Avancé**.
+1. Cliquez l'icône Wi‑Fi en haut à droite de l'écran.
+2. Cliquez **Préférences réseau**. Si un cadenas fermé s’affiche, cliquez dessus pour le déverrouiller avec le mot de passe administrateur.
+3. Cliquez **Avancé**.
 4. Sélectionnez l'onglet **Proxys** → activez **Configuration de serveur mandataire automatique**.
 5. Saisissez :copier[https://proxy.umontreal.ca].
-6. Cliquez sur **OK**, puis **Appliquer**.
+6. Cliquez **OK**, puis **Appliquer**.
 
 Pour désinstaller le proxy, refaites les mêmes étapes et désactivez **Configuration de serveur mandataire automatique** à l’étape 4.
 
@@ -162,11 +162,11 @@ Apple limite la compatibilité de Safari avec notre proxy. Sur iPhone et iPad, v
 :::
 
 :::onglet[Linux]
-1. Cliquez sur **Wi-Fi** (en haut à droite)
-2. Cliquez sur **Paramètres**
-3. Cliquez sur **Réseau**
+1. Cliquez **Wi-Fi** (en haut à droite)
+2. Cliquez **Paramètres**
+3. Cliquez **Réseau**
 4. Activez **Serveur mandataire** ou **Proxy**
-5. Cliquez sur **Automatique**
+5. Cliquez **Automatique**
 6. Dans URL de configuration, tapez sans espace :copier[https://proxy.umontreal.ca]
 7. Fermez la fenêtre
 :::
